@@ -1,0 +1,69 @@
+{
+  "detections": [
+    {
+      "x_center": 100.0,
+      "y_center": 200.0,
+      "width": 15.0,
+      "height": 15.0,
+      "confidence": 0.85
+    },
+    {
+      "x_center": 150.0,
+      "y_center": 200.0,
+      "width": 15.0,
+      "height": 15.0,
+      "confidence": 0.88
+    },
+    {
+      "x_center": 200.0,
+      "y_center": 200.0,
+      "width": 15.0,
+      "height": 15.0,
+      "confidence": 0.82
+    },
+    {
+      "x_center": 350.0,
+      "y_center": 200.0,
+      "width": 15.0,
+      "height": 15.0,
+      "confidence": 0.87
+    },
+    {
+      "x_center": 400.0,
+      "y_center": 200.0,
+      "width": 15.0,
+      "height": 15.0,
+      "confidence": 0.90
+    },
+    {
+      "x_center": 100.0,
+      "y_center": 250.0,
+      "width": 15.0,
+      "height": 15.0,
+      "confidence": 0.85
+    },
+    {
+      "x_center": 150.0,
+      "y_center": 250.0,
+      "width": 15.0,
+      "height": 15.0,
+      "confidence": 0.88
+    },
+    {
+      "x_center": 200.0,
+      "y_center": 250.0,
+      "width": 15.0,
+      "height": 15.0,
+      "confidence": 0.83
+    },
+    {
+      "x_center": 500.0,
+      "y_center": 500.0,
+      "width": 15.0,
+      "height": 15.0,
+      "confidence": 0.35
+    }
+  ]
+}
+
+
